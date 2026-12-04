@@ -21,8 +21,6 @@ void display() {
 int main(int argc, char** argv)
 {
     int* p = new int(10);
-    delete p;
-    p = nullptr;
     int result = multi(1, 2);
     std::cout<< "result: "<< result <<std::endl;
     std::cout<< "hello world!"<<std::endl;
