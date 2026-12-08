@@ -23,8 +23,6 @@ int main(int argc, char** argv)
     delete p;
     p = nullptr;
     int result = multi(1, 2);
-    int* p1 = nullptr;
-    *p1 = 6;
     std::cout<< "result: "<< result <<std::endl;
     std::cout<< "hello world!"<<std::endl;
     return 0;
